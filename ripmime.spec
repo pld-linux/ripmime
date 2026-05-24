@@ -2,7 +2,7 @@ Summary:	ripMIME extract the attached files out of a MIME encoded email package
 Summary(pl.UTF-8):	Narzędzie wyciągające załączniki z wiadomości kodowanych MIME
 Name:		ripmime
 Version:	1.4.0.10
-Release:	1
+Release:	2
 License:	BSD
 Group:		Networking/Utilities
 Source0:	http://www.pldaniels.com/ripmime/%{name}-%{version}.tar.gz
