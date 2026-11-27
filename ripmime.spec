@@ -1,13 +1,13 @@
 Summary:	ripMIME extract the attached files out of a MIME encoded email package
 Summary(pl.UTF-8):	Narzędzie wyciągające załączniki z wiadomości kodowanych MIME
 Name:		ripmime
-Version:	1.4.0.10
-Release:	2
+Version:	1.4.1.0
+Release:	1
 License:	BSD
 Group:		Networking/Utilities
-Source0:	http://www.pldaniels.com/ripmime/%{name}-%{version}.tar.gz
-# Source0-md5:	bb0844b0e73625ef79206d3fe620716e
-URL:		http://www.pldaniels.com/ripmime/
+Source0:	https://github.com/inflex/ripMIME/archive/%{version}/%{name}-%{version}.tar.gz
+# Source0-md5:	78f0e8bac8c0576058b2ba19d5952a86
+URL:		https://github.com/inflex/ripMIME
 BuildRequires:	sed >= 4.0
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
@@ -23,7 +23,7 @@ ripMIME to mały program stworzony jako część komercyjnego Xamime
 dołączonych do wiadomości kodowanych MIME.
 
 %prep
-%setup  -q
+%setup -q -n ripMIME-%{version}
 %{__sed} -i -e '6s,ripMIME,ripmime,g' ripmime.1
 
 %build
